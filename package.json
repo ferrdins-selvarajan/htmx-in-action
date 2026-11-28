@@ -1,0 +1,20 @@
+{
+  "name": "htmx-in-action",
+  "version": "1.0.0",
+  "description": "htmx in Action: small htmx demos served by Express (inline email validation, fetching users, temperature converter, live polling, active search)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
